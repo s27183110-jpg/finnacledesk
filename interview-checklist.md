@@ -38,8 +38,8 @@ For each question, write two or three sentences in your own words, with one real
 1.
 2.
 3.
-4.
+4. If Gemini is busy or the connection drops, my code tries up to 3 times, with a longer wait between attempts. If it still can't get through, `handler.py` asks the user to try again in a moment. The failure test checks that it stops at that limit instead of retrying forever.
 5.
 6.
-7.
+7. My recorded CLI check used 82 tokens in total. I take the counts straight from Gemini, and LangSmith uses them to work out the cost. The code also measures the time including retries, but I haven't saved a response time or a dollar amount for that answer.
 8.

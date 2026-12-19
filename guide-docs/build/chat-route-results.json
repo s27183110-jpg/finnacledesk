@@ -1,0 +1,157 @@
+[
+  {
+    "case": "meal",
+    "status": 200,
+    "response": {
+      "reply": "Based on the FinWorks handbook, your meal limit (the whole bill) depends on your grade as set out in HR-017 (FIN-001):\n\n* Grade 1: ₹1,500\n* Grade 2: ₹2,000\n* Grade 3: ₹2,500\n\nPlease check HR-017 to find your specific grade.",
+      "steps": [
+        {
+          "kind": "search",
+          "title": "Searched the handbook",
+          "detail": "5 passages, best match 0.71",
+          "seconds": 0.62
+        },
+        {
+          "kind": "ai",
+          "title": "Asked Gemini",
+          "seconds": 0.79,
+          "tokens": 800
+        }
+      ],
+      "usage": {
+        "ai_calls": 1,
+        "input_tokens": 715,
+        "output_tokens": 85,
+        "total_tokens": 800,
+        "seconds": 1.42
+      },
+      "citations": [
+        {
+          "id": "FIN-001",
+          "title": "Meals",
+          "text": "A meal for FinWorks staff only, during business travel or a working day spent on client work, up to your grade's limit per meal (the whole bill):\n\n* Grade 1: ₹1,500  \n* Grade 2: ₹2,000  \n* Grade 3: ₹2,500\n\nYour grade is set out in HR-017. If a client eats with you, it is client entertainment (FIN-007), not a meal.",
+          "source": "FinWorks Finance Policy",
+          "score": 0.71
+        }
+      ],
+      "confidence": {
+        "level": "verified",
+        "score": 0.71
+      }
+    }
+  },
+  {
+    "case": "missing-rule",
+    "status": 200,
+    "response": {
+      "reply": "The provided handbook passages do not contain rule FIN-099. If the handbook doesn't cover the question, please ask the Finance team.",
+      "steps": [
+        {
+          "kind": "search",
+          "title": "Searched the handbook",
+          "detail": "5 passages, best match 0.75",
+          "seconds": 0.64
+        },
+        {
+          "kind": "ai",
+          "title": "Asked Gemini",
+          "seconds": 0.67,
+          "tokens": 410
+        }
+      ],
+      "usage": {
+        "ai_calls": 1,
+        "input_tokens": 380,
+        "output_tokens": 30,
+        "total_tokens": 410,
+        "seconds": 1.31
+      },
+      "confidence": {
+        "level": "unsure",
+        "score": 0.75,
+        "note": "The answer cites no handbook rule."
+      }
+    }
+  },
+  {
+    "case": "client-dinner",
+    "status": 200,
+    "response": {
+      "reply": "Yes, you can claim a client dinner under client entertainment (FIN-007). If the meal or event is above ₹3,000, you must get your manager's approval before the event, and it will have a reference such as PA-21 (FIN-007). If you do not have this reference, the claim goes to your manager marked \"no pre-approval\", along with a written reason (FIN-007). Additionally, please note that if a client eats with you, it is classified as client entertainment rather than a standard staff meal (FIN-001).",
+      "steps": [
+        {
+          "kind": "search",
+          "title": "Searched the handbook",
+          "detail": "5 passages, best match 0.77",
+          "seconds": 0.89
+        },
+        {
+          "kind": "ai",
+          "title": "Asked Gemini",
+          "seconds": 0.74,
+          "tokens": 860
+        }
+      ],
+      "usage": {
+        "ai_calls": 1,
+        "input_tokens": 733,
+        "output_tokens": 127,
+        "total_tokens": 860,
+        "seconds": 1.63
+      },
+      "citations": [
+        {
+          "id": "FIN-007",
+          "title": "Client entertainment",
+          "text": "A meal or event where a client is a guest. Above ₹3,000, get your manager's approval before the event. It has a reference such as PA-21. Without it, the claim goes to your manager marked \"no pre-approval\", with a written reason.",
+          "source": "FinWorks Finance Policy",
+          "score": 0.77
+        },
+        {
+          "id": "FIN-001",
+          "title": "Meals",
+          "text": "A meal for FinWorks staff only, during business travel or a working day spent on client work, up to your grade's limit per meal (the whole bill):\n\n* Grade 1: ₹1,500  \n* Grade 2: ₹2,000  \n* Grade 3: ₹2,500\n\nYour grade is set out in HR-017. If a client eats with you, it is client entertainment (FIN-007), not a meal.",
+          "source": "FinWorks Finance Policy",
+          "score": 0.75
+        }
+      ],
+      "confidence": {
+        "level": "verified",
+        "score": 0.77
+      }
+    }
+  },
+  {
+    "case": "outside-scope",
+    "status": 200,
+    "response": {
+      "reply": "I only handle Finance policy questions from the FinWorks handbook. This question is outside my scope.",
+      "steps": [
+        {
+          "kind": "search",
+          "title": "Searched the handbook",
+          "detail": "5 passages, best match 0.50",
+          "seconds": 0.63
+        },
+        {
+          "kind": "ai",
+          "title": "Asked Gemini",
+          "seconds": 0.96,
+          "tokens": 821
+        }
+      ],
+      "usage": {
+        "ai_calls": 1,
+        "input_tokens": 802,
+        "output_tokens": 19,
+        "total_tokens": 821,
+        "seconds": 1.59
+      },
+      "confidence": {
+        "level": "unsure",
+        "score": 0.5,
+        "note": "The answer cites no handbook rule."
+      }
+    }
+  }
+]

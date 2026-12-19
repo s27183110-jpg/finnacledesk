@@ -36,10 +36,10 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.
-2.
+2. In `handbook_search.py`, `found_rule_ids()` keeps a cited rule only when the search actually retrieved it, so a made-up FIN-099 cannot become a source. The six course tests passed, and live checks showed a FIN-001 source for meals and no sources for FIN-099. I also compared the live meal limits with FIN-001: ₹1,500, ₹2,000, and ₹2,500 for grades 1, 2, and 3.
 3.
 4. If Gemini is busy or the connection drops, my code tries up to 3 times, with a longer wait between attempts. If it still can't get through, `handler.py` asks the user to try again in a moment. The failure test checks that it stops at that limit instead of retrying forever.
 5.
-6.
+6. The handbook search stores one vector per rule in Chroma and retrieves the closest 5 passages using cosine distance. In `handbook_search.py`, I turn each distance into a score with `1 - distance`, clamped between 0 and 1. A set of retrieved rule IDs makes citation membership checks efficient, while a second set removes duplicates and a list preserves the reply's first-mention order.
 7. My recorded CLI check used 82 tokens in total. I take the counts straight from Gemini, and LangSmith uses them to work out the cost. The code also measures the time including retries, but I haven't saved a response time or a dollar amount for that answer.
 8.
